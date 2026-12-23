@@ -1,0 +1,39 @@
+run_id,timestamp_start,timestamp_end,duration_min,model,split,hyperparameters,hr_10,mrr_10,ndcg_10,coverage_10
+20261223_212306_random,2026-12-23 21:23:06,2026-12-23 21:23:06,0.0032,random,val,uniform random scores of the candidates,0.0983,0.0291,0.0449,1.0
+20261223_212306_most_popular,2026-12-23 21:23:06,2026-12-23 21:23:06,0.0032,most_popular,val,number of users who reviewed the game,0.4748,0.2103,0.2723,0.1964
+20261223_212306_random,2026-12-23 21:23:06,2026-12-23 21:23:07,0.0033,random,test,uniform random scores of the candidates,0.099,0.0294,0.0453,1.0
+20261223_212307_most_popular,2026-12-23 21:23:07,2026-12-23 21:23:07,0.0033,most_popular,test,number of users who reviewed the game,0.4532,0.1942,0.2548,0.1978
+20261223_212307_itemknn_k20,2026-12-23 21:23:07,2026-12-23 21:23:11,0.0703,itemknn_k20,val,neighbours=20,0.2419,0.1744,0.1901,1.0
+20261223_212311_itemknn_k50,2026-12-23 21:23:11,2026-12-23 21:23:15,0.0712,itemknn_k50,val,neighbours=50,0.3057,0.2228,0.2425,1.0
+20261223_212315_itemknn_k100,2026-12-23 21:23:15,2026-12-23 21:23:20,0.0772,itemknn_k100,val,neighbours=100,0.3672,0.2571,0.2836,1.0
+20261223_212320_itemknn_k200,2026-12-23 21:23:20,2026-12-23 21:23:25,0.087,itemknn_k200,val,neighbours=200,0.4393,0.2861,0.3229,1.0
+20261223_212325_itemknn_k500,2026-12-23 21:23:25,2026-12-23 21:23:31,0.1063,itemknn_k500,val,neighbours=500,0.5121,0.3092,0.3575,1.0
+20261223_212331_itemknn_k1000,2026-12-23 21:23:31,2026-12-23 21:23:39,0.1292,itemknn_k1000,val,neighbours=1000,0.536,0.3161,0.3682,1.0
+20261223_212339_itemknn_k2000,2026-12-23 21:23:39,2026-12-23 21:23:50,0.171,itemknn_k2000,val,neighbours=2000,0.5474,0.3205,0.3742,0.9999
+20261223_212350_itemknn_kall,2026-12-23 21:23:50,2026-12-23 21:23:55,0.0969,itemknn_kall,val,neighbours=all,0.5488,0.3211,0.375,0.9999
+20261223_212355_itemknn_kall,2026-12-23 21:23:55,2026-12-23 21:24:02,0.1099,itemknn_kall,test,neighbours=all,0.5424,0.3144,0.3683,0.9999
+20261223_212402_als_alpha1_f16,2026-12-23 21:24:02,2026-12-23 21:24:05,0.0516,als_alpha1_f16,val,weighting=alpha1; factors=16; regularization=0.1; iterations=30,0.549,0.3006,0.3592,0.6505
+20261223_212405_als_alpha1_f32,2026-12-23 21:24:05,2026-12-23 21:24:08,0.0529,als_alpha1_f32,val,weighting=alpha1; factors=32; regularization=0.1; iterations=30,0.5495,0.3053,0.3628,0.7325
+20261223_212408_als_alpha1_f64,2026-12-23 21:24:08,2026-12-23 21:24:12,0.0574,als_alpha1_f64,val,weighting=alpha1; factors=64; regularization=0.1; iterations=30,0.5429,0.3055,0.3616,0.7942
+20261223_212412_als_alpha1_f128,2026-12-23 21:24:12,2026-12-23 21:24:16,0.0788,als_alpha1_f128,val,weighting=alpha1; factors=128; regularization=0.1; iterations=30,0.527,0.3019,0.3551,0.8459
+20261223_212416_als_alpha10_f16,2026-12-23 21:24:16,2026-12-23 21:24:19,0.0497,als_alpha10_f16,val,weighting=alpha10; factors=16; regularization=0.1; iterations=30,0.6439,0.3787,0.4419,0.6974
+20261223_212419_als_alpha10_f32,2026-12-23 21:24:19,2026-12-23 21:24:23,0.053,als_alpha10_f32,val,weighting=alpha10; factors=32; regularization=0.1; iterations=30,0.6525,0.3994,0.4598,0.786
+20261223_212423_als_alpha10_f64,2026-12-23 21:24:23,2026-12-23 21:24:26,0.0592,als_alpha10_f64,val,weighting=alpha10; factors=64; regularization=0.1; iterations=30,0.64,0.4037,0.4602,0.8521
+20261223_212426_als_alpha10_f128,2026-12-23 21:24:26,2026-12-23 21:24:32,0.0926,als_alpha10_f128,val,weighting=alpha10; factors=128; regularization=0.1; iterations=30,0.6123,0.3964,0.448,0.8956
+20261223_212432_als_alpha40_f16,2026-12-23 21:24:32,2026-12-23 21:24:35,0.0619,als_alpha40_f16,val,weighting=alpha40; factors=16; regularization=0.1; iterations=30,0.6858,0.4116,0.477,0.7585
+20261223_212435_als_alpha40_f32,2026-12-23 21:24:35,2026-12-23 21:24:39,0.06,als_alpha40_f32,val,weighting=alpha40; factors=32; regularization=0.1; iterations=30,0.6867,0.4294,0.491,0.8481
+20261223_212439_als_alpha40_f64,2026-12-23 21:24:39,2026-12-23 21:24:43,0.0699,als_alpha40_f64,val,weighting=alpha40; factors=64; regularization=0.1; iterations=30,0.6626,0.4271,0.4835,0.905
+20261223_212443_als_alpha40_f128,2026-12-23 21:24:43,2026-12-23 21:24:49,0.1034,als_alpha40_f128,val,weighting=alpha40; factors=128; regularization=0.1; iterations=30,0.6235,0.4136,0.4639,0.9419
+20261223_212449_als_alpha80_f16,2026-12-23 21:24:49,2026-12-23 21:24:53,0.0579,als_alpha80_f16,val,weighting=alpha80; factors=16; regularization=0.1; iterations=30,0.7007,0.4233,0.4896,0.7887
+20261223_212453_als_alpha80_f32,2026-12-23 21:24:53,2026-12-23 21:24:57,0.0606,als_alpha80_f32,val,weighting=alpha80; factors=32; regularization=0.1; iterations=30,0.695,0.4361,0.4981,0.8791
+20261223_212457_als_alpha80_f64,2026-12-23 21:24:57,2026-12-23 21:25:01,0.0709,als_alpha80_f64,val,weighting=alpha80; factors=64; regularization=0.1; iterations=30,0.6641,0.4303,0.4863,0.9309
+20261223_212501_als_alpha80_f128,2026-12-23 21:25:01,2026-12-23 21:25:07,0.1027,als_alpha80_f128,val,weighting=alpha80; factors=128; regularization=0.1; iterations=30,0.6208,0.4115,0.4616,0.9636
+20261223_212507_als_alpha160_f16,2026-12-23 21:25:07,2026-12-23 21:25:10,0.0576,als_alpha160_f16,val,weighting=alpha160; factors=16; regularization=0.1; iterations=30,0.711,0.4301,0.4973,0.8297
+20261223_212510_als_alpha160_f32,2026-12-23 21:25:10,2026-12-23 21:25:14,0.0593,als_alpha160_f32,val,weighting=alpha160; factors=32; regularization=0.1; iterations=30,0.6954,0.4355,0.4978,0.914
+20261223_212514_als_alpha160_f64,2026-12-23 21:25:14,2026-12-23 21:25:18,0.0692,als_alpha160_f64,val,weighting=alpha160; factors=64; regularization=0.1; iterations=30,0.6598,0.4261,0.4821,0.957
+20261223_212518_als_alpha160_f128,2026-12-23 21:25:18,2026-12-23 21:25:25,0.1153,als_alpha160_f128,val,weighting=alpha160; factors=128; regularization=0.1; iterations=30,0.6131,0.4046,0.4545,0.9776
+20261223_212525_als_bm25_f16,2026-12-23 21:25:25,2026-12-23 21:25:28,0.0562,als_bm25_f16,val,weighting=bm25; factors=16; regularization=0.1; iterations=30,0.6311,0.3604,0.4247,0.6798
+20261223_212528_als_bm25_f32,2026-12-23 21:25:28,2026-12-23 21:25:32,0.0661,als_bm25_f32,val,weighting=bm25; factors=32; regularization=0.1; iterations=30,0.6294,0.3732,0.4341,0.7674
+20261223_212532_als_bm25_f64,2026-12-23 21:25:32,2026-12-23 21:25:37,0.0697,als_bm25_f64,val,weighting=bm25; factors=64; regularization=0.1; iterations=30,0.619,0.379,0.436,0.8357
+20261223_212537_als_bm25_f128,2026-12-23 21:25:37,2026-12-23 21:25:43,0.1025,als_bm25_f128,val,weighting=bm25; factors=128; regularization=0.1; iterations=30,0.5901,0.3752,0.4263,0.8776
+20261223_212543_als_alpha80_f32,2026-12-23 21:25:43,2026-12-23 21:25:47,0.0615,als_alpha80_f32,test,weighting=alpha80; factors=32; regularization=0.1; iterations=30,0.6755,0.4122,0.4752,0.897
